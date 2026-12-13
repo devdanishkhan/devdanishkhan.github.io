@@ -4,7 +4,7 @@
    ========================================================= */
 const CONFIG = {
   githubUser: "devdanishkhan",
-  linkedin: "YOUR_LINKEDIN_URL",            // e.g. https://www.linkedin.com/in/your-id/
+  linkedin: "https://www.linkedin.com/in/danish-khan-962ba1269/",
   upwork: "https://www.upwork.com/freelancers/~01fcdacb63e59a7baa",        // e.g. https://www.upwork.com/freelancers/~0123...
   upworkDeploy: "https://www.upwork.com/services/product/development-it-i-will-deploy-your-laravel-or-django-app-on-aws-ec2-with-rds-s3-and-ssl-2130288854543469459",
   upworkBugfix: "https://www.upwork.com/services/product/development-it-your-laravel-app-s-bugs-fixed-and-its-speed-and-performance-improved-2130295084589933022",
