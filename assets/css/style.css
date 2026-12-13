@@ -177,6 +177,7 @@ h2 em { font-weight: 500; }
 .xp-title { flex: 1; min-width: 200px; }
 .xp-title h4 { font-size: 21px; font-weight: 800; line-height: 1.25; }
 .xp-title p { color: var(--muted); font-weight: 600; font-size: 15px; }
+.xp-title .xp-promo { margin-top: 4px; font-size: 13.5px; font-weight: 500; }
 .date { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--gold); background: rgba(184, 121, 61, .1); padding: 6px 12px; border-radius: 20px; white-space: nowrap; }
 .date.now { color: var(--green); background: rgba(47, 158, 91, .1); }
 .date.now i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
